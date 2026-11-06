@@ -85,7 +85,7 @@ function ContactRow({ label, text, href }) {
     </>
   );
   if (!href) return <div className="contact-row">{content}</div>;
-  const external = /^https?:/.test(href);
+  const external = /^https?:/.test(href) || href.endsWith('.pdf');
   return (
     <a className="contact-row" href={href} {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}>
       {content}

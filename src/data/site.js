@@ -1,3 +1,5 @@
+import cvUrl from '../assets/Shayan Khan CV.pdf';
+
 export const aboutCopy = [
   "I'm Shayan Khan, a CGI artist and graphics designer with a strong interest in 3D design, digital environments, cinematic visuals, and realistic rendering.",
   "I create visually engaging 3D scenes through modeling, texturing, lighting, animation, and composition. I'm especially interested in environment creation, cinematic camera work, materials, lighting, and rendering.",
@@ -20,4 +22,5 @@ export const contacts = [
   { label: 'Email', text: 'shayankhan3103@gmail.com', href: 'mailto:shayankhan3103@gmail.com' },
   { label: 'Behance', text: 'behance.net/shayansk', href: 'https://www.behance.net/shayansk' },
   { label: 'Instagram', text: 'Shayan.SK_renders', href: 'https://www.instagram.com/shayan.sk_renders/' },
+  { label: 'CV', text: 'Open CV', href: cvUrl },
 ];
