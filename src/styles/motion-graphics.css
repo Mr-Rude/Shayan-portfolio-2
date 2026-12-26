@@ -1,0 +1,15 @@
+/* Additions to the shared unreal-* layout. Matches cinematic-realism.css, plus 4:3 whiteboard clips. */
+.motion-case-study .back{margin-bottom:34px}
+.motion-case-study .unreal-media--portrait .unreal-media-frame{aspect-ratio:9 / 16}
+.motion-case-study .unreal-media--board .unreal-media-frame{aspect-ratio:4 / 3}
+.motion-case-study .unreal-pair{max-width:760px;margin-inline:auto}
+.motion-case-study .unreal-trio,.motion-case-study .unreal-pair{align-items:start}
+.motion-case-study .motion-second-row{margin-top:78px}
+.motion-case-study .detail-end{padding:36px 0}
+
+@media (max-width:760px){
+  .motion-case-study .back{margin-bottom:28px}
+}
+@media (max-width:520px){
+  .motion-case-study .motion-second-row{margin-top:22px}
+}

@@ -10,6 +10,14 @@ import desktop4 from '../assets/Cave/before-after.mp4';
 import mobile4 from '../assets/mobile/Cave/before-after.mp4';
 import desktop5 from '../assets/PremierePro/videos/Fishermen Main.mp4';
 import mobile5 from '../assets/mobile/PremierePro/videos/Fishermen Main.mp4';
+import desktop6 from '../assets/Cinematic Realism/videos/Cinematic Realism.mp4';
+import mobile6 from '../assets/mobile/Cinematic Realism/videos/Cinematic Realism.mp4';
+import desktop7 from '../assets/3D Animation/videos/3D Animation and CGI.mp4';
+import mobile7 from '../assets/mobile/3D Animation/videos/3D Animation and CGI.mp4';
+import desktop8 from '../assets/2D Animation/videos/2D Animation.mp4';
+import mobile8 from '../assets/mobile/2D Animation/videos/2D Animation.mp4';
+import desktop9 from '../assets/Motion Graphics/videos/Motion Graphics.mp4';
+import mobile9 from '../assets/mobile/Motion Graphics/videos/Motion Graphics.mp4';
 
 export const mobileVideoSources = new Map([
   [desktop0, mobile0],
@@ -18,4 +26,8 @@ export const mobileVideoSources = new Map([
   [desktop3, mobile3],
   [desktop4, mobile4],
   [desktop5, mobile5],
+  [desktop6, mobile6],
+  [desktop7, mobile7],
+  [desktop8, mobile8],
+  [desktop9, mobile9],
 ]);

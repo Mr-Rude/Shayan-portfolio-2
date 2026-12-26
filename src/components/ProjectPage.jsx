@@ -1,4 +1,8 @@
 import CaveCaseStudy from './CaveCaseStudy.jsx';
+import CinematicRealismCaseStudy from './CinematicRealismCaseStudy.jsx';
+import ThreeDAnimationCaseStudy from './ThreeDAnimationCaseStudy.jsx';
+import TwoDAnimationCaseStudy from './TwoDAnimationCaseStudy.jsx';
+import MotionGraphicsCaseStudy from './MotionGraphicsCaseStudy.jsx';
 import CaseStudyAudio from './CaseStudyAudio.jsx';
 import { caseStudy } from '../data/projects.js';
 import Footer from './Footer.jsx';
@@ -30,6 +34,10 @@ function ProjectContent({ project }) {
   const tone = project.tone;
 
   if (project.id === 'cinematic-cave') return <CaveCaseStudy />;
+  if (project.id === 'cinematic-realism') return <CinematicRealismCaseStudy />;
+  if (project.id === '3d-animation') return <ThreeDAnimationCaseStudy />;
+  if (project.id === '2d-animation') return <TwoDAnimationCaseStudy />;
+  if (project.id === 'motion-graphics') return <MotionGraphicsCaseStudy />;
 
   if (project.id === 'gpt-ai') {
     return <HeadphonesCaseStudy project={project} />;

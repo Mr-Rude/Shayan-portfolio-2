@@ -1,6 +1,14 @@
 import { software } from './software.js';
 import cavePoster from '../assets/Cave Environment/Cinematic Cave Display Image.optimized.webp';
 import caveFilm from '../assets/Cave/cave-film.mp4';
+import realismThumbnail from '../assets/Cinematic Realism/Portfolio page Display image.optimized.webp';
+import realismPreview from '../assets/Cinematic Realism/videos/Preview.mp4';
+import threeDThumbnail from '../assets/3D Animation/Portfolio page Display image.optimized.webp';
+import threeDPreview from '../assets/3D Animation/videos/Preview.mp4';
+import twoDThumbnail from '../assets/2D Animation/Portfolio page Display image.optimized.webp';
+import twoDPreview from '../assets/2D Animation/videos/Preview.mp4';
+import motionThumbnail from '../assets/Motion Graphics/Portfolio page Display image.optimized.webp';
+import motionPreview from '../assets/Motion Graphics/videos/Preview.mp4';
 // All project content lives here. Replace placeholders with final titles,
 // copy and media as work is selected.
 
@@ -20,13 +28,17 @@ import fishermanThumbnail from '../assets/PremierePro/Screenshot 2026-09-22 2050
 import gptMainVideo from '../assets/GPT/Videos/Main Video.mp4';
 import substanceMainVideo from '../assets/Substance Painter/video/substance-painter-showcase-full-frame-15s.mp4';
 
-const names = ['Unreal Engine', 'Blender', 'Maya', 'Illustrator', 'After Effects', 'Premiere Pro', 'Substance Painter', 'GPT', 'Environment'];
-const ids = ['unreal-engine', 'blender', 'maya', 'illustrator', 'after-effects', 'premiere-pro', 'substance-painter', 'gpt-ai', 'cinematic-cave'];
+const names = ['Unreal Engine', 'Blender', 'Maya', 'Illustrator', 'After Effects', 'Premiere Pro', 'Substance Painter', 'GPT', 'Environment', 'AI film', 'AI film', 'AI film', 'AI motion graphics'];
+const ids = ['unreal-engine', 'blender', 'maya', 'illustrator', 'after-effects', 'premiere-pro', 'substance-painter', 'gpt-ai', 'cinematic-cave', 'cinematic-realism', '3d-animation', '2d-animation', 'motion-graphics'];
 const tones = ['', 'mint', 'blue', 'warm', 'blue', 'mint', '', 'warm'];
 const wideIndices = [0, 2, 3, 4, 5, 6];
 const iconPreviewClasses = { 'unreal-engine': 'u', blender: 'b', maya: 'm', illustrator: 'ai', 'after-effects': 'ae', 'premiere-pro': 'pr', 'substance-painter': 'pt', 'gpt-ai': 'gpt' };
 const iconPreviewFor = (id) => software.find((icon) => icon.cls === iconPreviewClasses[id])?.videoSrc || null;
 const caseStudyDetails = {
+  'cinematic-realism': { title: 'Realistic AI Videos', description: 'Cinematic work made with AI: realistic people, places and animals.', thumbnailLabel: 'AI Realistic Videos', thumbnailUrl: realismThumbnail, portfolioVideoSrc: realismPreview },
+  '3d-animation': { title: '3D AI Videos', description: 'Characters, toy worlds and 3D visualization made entirely with AI.', thumbnailLabel: 'AI 3D Videos', thumbnailUrl: threeDThumbnail, portfolioVideoSrc: threeDPreview },
+  '2d-animation': { title: '2D AI Videos', description: 'Cartoon characters, comic-book ink, paper collage and storybook paintings, all made with AI.', thumbnailLabel: 'AI 2D Videos', thumbnailUrl: twoDThumbnail, portfolioVideoSrc: twoDPreview },
+  'motion-graphics': { title: 'AI Motion Graphics', description: 'Animated work made with AI: 3D type, flat characters and mixed media.', thumbnailLabel: 'AI Motion Graphics', thumbnailUrl: motionThumbnail, portfolioVideoSrc: motionPreview },
   'cinematic-cave': { title: 'Cinematic Cave Environment', description: 'A hidden chamber shaped by weathered stone, reflective water and contrasting light.', thumbnailUrl: cavePoster, portfolioVideoSrc: caveFilm },
   'illustrator': {
     title: 'Ideas in every shape',
@@ -80,7 +92,7 @@ const caseStudyDetails = {
   },
 };
 
-export const projects = Array.from({ length: 12 }, (_, i) => ({
+export const projects = Array.from({ length: 13 }, (_, i) => ({
   id: ids[i] || `additional-${i - 7}`,
   software: names[i] || 'To be selected',
   title: caseStudyDetails[ids[i]]?.title || (i === 4 ? 'Types of 2D animation.' : i === 7 ? 'AI Headphones' : i < 8 ? `${names[i]} project` : `Additional project ${String(i - 7).padStart(2, '0')}`),
@@ -105,7 +117,7 @@ export const projects = Array.from({ length: 12 }, (_, i) => ({
       || (i === 0 ? '1xUwqvB7zuI' : i === 1 ? 'pXEKJn-RP54' : i === 2 ? 'qilFeNUbXiw' : i === 4 ? 'QsRQ7NqAiuI' : i === 7 ? 'G3YcTGkSOL8' : null),
 }));
 
-const portfolioProjectIds = ['unreal-engine', 'after-effects', 'premiere-pro', 'maya', 'blender', 'gpt-ai', 'substance-painter', 'illustrator', 'cinematic-cave'];
+const portfolioProjectIds = ['unreal-engine', 'after-effects', 'premiere-pro', 'maya', 'blender', 'gpt-ai', 'substance-painter', 'illustrator', 'cinematic-cave', 'cinematic-realism', '3d-animation', '2d-animation', 'motion-graphics'];
 
 // Homepage project stages: each inner array is one full-screen stage.
 export const homeGroups = [[2], [1], [0], [7], [4]];

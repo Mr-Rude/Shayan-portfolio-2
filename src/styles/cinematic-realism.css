@@ -1,0 +1,17 @@
+/* Additions to the shared unreal-* layout for vertical 9:16 footage. */
+.realism-case-study .back{margin-bottom:34px}
+.realism-case-study .unreal-media--portrait .unreal-media-frame{aspect-ratio:9 / 16}
+.realism-case-study .unreal-pair{max-width:760px;margin-inline:auto}
+.realism-case-study .unreal-trio,.realism-case-study .unreal-pair{align-items:start}
+.realism-case-study .realism-second-row{margin-top:78px}
+.realism-presenters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:88px}
+.realism-case-study .detail-end{padding:36px 0}
+
+@media (max-width:760px){
+  .realism-case-study .back{margin-bottom:28px}
+  .realism-presenters{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:76px}
+}
+@media (max-width:520px){
+  .realism-case-study .realism-second-row{margin-top:22px}
+  .realism-presenters{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px}
+}
